@@ -69,6 +69,13 @@ article{width:100%}.fan{height:24vw}.fan .card{width:13vw}
 .fan{margin-bottom:clamp(44px,6vw,82px)}
 :root{--ink:#751723;--paper:#fff8e4}
 header i{color:#e18b15}
+header .version{font:600 13px/1.2 Arial,sans-serif;letter-spacing:normal;color:#86534c;white-space:nowrap;margin-top:.85em}
+@media(max-width:420px){
+ header,header strong,header nav{gap:4px}
+ header .version{font-size:11px}
+ header nav button{padding:0 6px}
+}
+@media(max-width:360px){header i{display:none}}
 .c0{--c:#228eda}.c1{--c:#f36b23}.c2{--c:#6853b2}.c3{--c:#77bb39}.c4{--c:#ec2686}
 .row i,small{color:white;text-shadow:0 1px 2px #3338}
 .card{background:linear-gradient(135deg,#fff2 25%,transparent 25% 75%,#0001 75%) 0 0/18px 18px,var(--c);color:white;border:3px solid white;box-shadow:0 3px 6px #47142250;text-shadow:0 2px 3px #0003}
