@@ -1,0 +1,11 @@
+# Publish only the game and this allowlist.
+/*
+!/.gitignore
+!/index.html
+!/style.css
+!/app.js
+!/sw.js
+!/manifest.webmanifest
+!/180.png
+!/192.png
+!/512.png
