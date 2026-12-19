@@ -163,6 +163,6 @@ function render(){
  main.innerHTML='<section class="game">'+head+body+'</section>'
 }
 document.querySelector('#home').onclick=()=>{if(confirm('Lopetetaanko nykyinen peli?'))reset()}
-document.querySelector('#help').onclick=()=>dialog.showModal()
+document.querySelector('#help').onclick=()=>{dialog.showModal();dialog.scrollTop=0}
 render()
 if('serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js')

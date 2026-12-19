@@ -49,6 +49,15 @@ small{display:inline-block;background:var(--c);padding:7px;border-radius:9px;fon
 .score div{flex:1}
 dialog{max-width:min(90vw,540px);color:var(--ink);line-height:1.45;padding:30px}
 dialog::backdrop{background:#22183699}
+dialog.rules{width:min(92vw,640px);max-width:92vw;max-height:88dvh;padding:0 24px 24px;overscroll-behavior:contain}
+.rules form:first-child{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;background:#fffefa;padding:14px 0;border-bottom:1px solid var(--line)}
+.rules h2{margin:0;font-size:clamp(24px,5vw,36px)}
+.rules ul{padding-left:22px}
+.rules li{margin:8px 0}
+.rules table{width:100%;border-spacing:3px;text-align:center}
+.rules caption,.rules th{text-align:left;font-weight:bold}
+.rules td{background:#fff1cf;border-radius:6px;padding:6px 0;width:16%}
+.rules td:nth-child(3){background:var(--ink);color:white;font-weight:bold}
 @media(orientation:portrait){
 .setup{flex-direction:column;justify-content:center;gap:22px}
 .panel{width:min(94%,500px)}

@@ -4,15 +4,38 @@
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="180.png"><link rel="stylesheet" href="style.css">
 <header><strong><i>↕</i> Mind Up!</strong><nav><button id="home" hidden>Uusi peli</button> <button id="help">? &nbsp; Ohjeet</button></nav></header>
 <main></main>
-<dialog><h2>Näin pelaat</h2>
-<p>Kaikki pelaavat yhden kortin salassa. Pelatut kortit järjestetään pienimmästä suurimpaan. Pienimmän pelannut saa pöydän vasemman kortin, toiseksi pienimmän seuraavan ja niin edelleen. Pelatut kortit muodostavat uuden pöytärivin.</p>
+<dialog class="rules" aria-labelledby="rules-title">
+<form method="dialog"><h2 id="rules-title">Näin pelaat</h2><button autofocus>Sulje</button></form>
+<p>Kerää pöydästä kortteja arvokkaisiin värisarakkeisiin. Kolmen kierroksen jälkeen eniten pisteitä kerännyt voittaa.</p>
+<h3>Pelin alussa</h3>
+<p>Valitse 3–6 pelaajaa. Nimen vierestä voit vaihtaa tekoälyn ihmiseksi. Ensimmäiseen peliin sopii 0 bonustavoitetta.</p>
+<ul>
+<li>Peli sekoittaa 60 korttia, jotka on numeroitu 1–60. Värejä on viisi, kutakin 12 korttia.</li>
+<li>Jokainen saa käteensä <strong>7 salaista korttia</strong>.</li>
+<li>Pöydälle käännetään näkyviin <strong>yhtä monta korttia kuin on pelaajia</strong>. Ne ovat numerojärjestyksessä pienimmästä suurimpaan vasemmalta oikealle.</li>
+<li>Jokaisella on viisi tyhjää pistesaraketta. Niiden arvot 1–5 arvotaan kaikille samaan järjestykseen.</li>
+</ul>
+<h3>Miten saat haluamasi kortin?</h3>
+<p>Katso pöydän yläriviä. Jos haluat vasemman kortin, yritä pelata pienempi numero kuin muut. Oikeanpuoleisimman saa suurimmalla numerolla.</p>
+<p>Napauta yhtä oman kätesi korttia alarivillä ja vahvista painamalla <strong>Pelaa kortti</strong>. Jos pelaatte samalla laitteella, anna se seuraavalle pelaajalle, kun hänen nimensä näkyy.</p>
+<p>Kun kaikki ovat valinneet salassa, peli järjestää pelatut kortit pienimmästä suurimpaan. Saat pöydästä kortin, joka on samalla sijalla kuin pelaamasi kortti.</p>
+<table>
+<caption>Esimerkki neljällä pelaajalla</caption>
+<tr><th scope="row">Pöydällä</th><td>12</td><td>37</td><td>46</td><td>59</td></tr>
+<tr><th scope="row">Pelatut</th><td>35</td><td>36</td><td>40</td><td>47</td></tr>
+</table>
+<p>Pelasit <strong>36</strong>. Se on toiseksi pienin, joten saat pöydän toisen kortin <strong>37</strong>. Pelatut kortit 35, 36, 40 ja 47 jäävät pöytään seuraavaa vuoroa varten.</p>
 <h3>Värit ja pisteet</h3>
-Uusi väri täyttää ensimmäisen vapaan sarakkeen vasemmalta. Sama väri menee aina samaan sarakkeeseen. Jokainen kortti tuo sarakkeen pistemäärän sekä kortin oman plussan tai miinuksen. Napauta nimeä nähdäksesi kokoelman. Pelin aikana näkyvät pisteet eivät sisällä keskeneräisen kierroksen tavoitteita.
-<h3>Kolme kierrosta</h3>
-Viimeinen käsikortti siirtyy suoraan omaan kokoelmaan. Pöytärivi säilyy. Saat keräämäsi kortit ja yhden uuden seuraavalle kierrokselle. Käsikortteja on 7, 8 ja 9. Yhteinen pistejärjestys arvotaan joka kierroksella.
-<p>Eniten pisteitä saanut voittaa. Tasapelin ratkaisee viimeinen kierros, senkin tasan mennessä voitto jaetaan.</p>
-<h3>Bonustavoitteet</h3>
-Tavoitteet pisteytetään kierroksen lopussa. Myös tasatulos täyttää eniten- ja vähiten-ehdot. Yksi tai kaksi tavoitetta vaihtuu joka kierroksella, 3–5 pysyy koko pelin.
+<p>Ensimmäinen saamasi kortti määrää vasemman sarakkeen värin. Jokainen uusi väri menee seuraavaan tyhjään sarakkeeseen vasemmalta. Samanväriset kortit kertyvät aina yhteen. Napauta pelaajan nimeä nähdäksesi hänen kokoelmansa.</p>
+<p>Jokainen kortti tuo sarakkeensa verran pisteitä. Lisää kortin mahdollinen plus tai vähennä miinus. Kortin iso numero vaikuttaa vain pelijärjestykseen.</p>
+<p>Esimerkiksi kaksi korttia 4 pisteen sarakkeessa tuovat 8 pistettä. Jos toisessa lukee −1 ja toisessa ei ole lisämerkintää, saat yhteensä <strong>7 pistettä</strong>.</p>
+<h3>Kierroksen loppu</h3>
+<p>Kun kädessä on yksi kortti jäljellä, se siirtyy suoraan omaan kokoelmaasi värinsä mukaan. Peli laskee kierroksen pisteet ja lisää ne kokonaispisteisiin.</p>
+<p>Pöytärivi säilyy. Saat keräämäsi kortit takaisin käteen ja pakasta yhden uuden. Pistesarakkeet tyhjenevät ja niiden arvot arvotaan uudelleen. Toisella kierroksella kädessä on 8 korttia ja kolmannella 9.</p>
+<p>Jos yhteispisteet ovat lopussa tasan, kolmannella kierroksella enemmän pisteitä saanut voittaa. Jos nekin ovat tasan, voitto jaetaan.</p>
+<h3>Vapaaehtoiset bonustavoitteet</h3>
+<p>Yhteiset tavoitteet näkyvät vuoronumeron alla. Jos täytät ehdon kierroksen lopussa, saat tavoitteen mukaisesti +2 tai −2 pistettä. Myös tasatulos täyttää eniten- ja vähiten-ehdot.</p>
+<p>Jos valitset 1–2 tavoitetta, ne vaihtuvat joka kierroksella. Jos valitset 3–5, samat tavoitteet pysyvät koko pelin.</p>
 <p>Maxime Rambourg · Catch Up Games. Epävirallinen sovitus.</p>
 <form method="dialog"><button class="primary">Selvä</button></form></dialog>
 <script src="app.js"></script></html>
